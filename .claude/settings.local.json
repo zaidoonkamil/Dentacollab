@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:nova-media.org)",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\devloper\\\\dentacollab\\\\public\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\devloper\\\\dentacollab\\\\src\\\\app\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\devloper\\\\dentacollab\\\\src\\\\components\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\devloper\\\\dentacollab\\\\src\\\\context\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\devloper\\\\dentacollab\\\\src\\\\translations\")",
+      "PowerShell(Copy-Item \"c:\\\\devloper\\\\dentacollab\\\\3.1.png\" \"c:\\\\devloper\\\\dentacollab\\\\public\\\\logo.png\" -Force)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(npx next *)"
+    ]
+  }
+}

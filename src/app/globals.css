@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #1e2b2b;
+  }
+
+  .font-arabic {
+    font-family: var(--font-cairo), "Cairo", sans-serif;
+  }
+
+  .font-english {
+    font-family: var(--font-inter), "Inter", sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #ffffff;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #0b7a6a;
+    border-radius: 3px;
+  }
+}
+
+@layer utilities {
+  .bg-cream {
+    background-color: #ffffff;
+  }
+
+  .text-teal {
+    color: #0b7a6a;
+  }
+
+  .text-gold {
+    color: #c9a22a;
+  }
+
+  .gradient-line {
+    background: linear-gradient(to left, #c9a22a, #0b7a6a);
+    height: 3px;
+    border-radius: 2px;
+  }
+
+  .card-shadow {
+    box-shadow: 0 2px 16px 0 rgba(0, 0, 0, 0.07);
+  }
+}
